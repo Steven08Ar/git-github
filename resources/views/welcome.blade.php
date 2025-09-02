@@ -690,7 +690,8 @@
         <div class="hero-content">
             <h1>Colección Premium</h1>
             <p>Descubre productos únicos diseñados para elevar tu estilo de vida</p>
-            <button class="cta-button" onclick="scrollToProducts()">Explorar Colección</button>
+            <a href="{{ url('detalles') }}"><button class="cta-button" onclick="scrollToProducts()">Explorar
+                    Colección</button></a>
         </div>
     </section>
 
